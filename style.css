@@ -3,3 +3,4 @@ header{display:flex;justify-content:space-between;align-items:center;border-bott
 header a{color:#1a1a1a;text-decoration:none;font-weight:700}nav a{margin-left:16px;font-weight:500;color:#0b57d0}
 h1{font-size:2rem;line-height:1.2}h2{margin-top:2rem}footer{margin-top:48px;border-top:1px solid #e5e5e5;padding-top:12px;font-size:.9rem;color:#555}footer a{color:#0b57d0}
 .yt{display:inline-flex;align-items:center;gap:8px;background:#f2f2f2;border-radius:8px;padding:8px 12px;font-size:.95rem}
+.card{border:1px solid #e5e5e5;border-radius:12px;padding:4px 20px 20px;margin:20px 0}.btn{display:inline-block;background:#c8102e;color:#fff;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:700}.ad{background:#fff7e6;border-radius:8px;padding:10px 14px}
